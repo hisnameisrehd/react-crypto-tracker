@@ -10,4 +10,4 @@ This project's objective is to ensure that the developer is always up to date on
 
 HTML, CSS, React, JSX, Coingecko (for fetching), Axios, Hooks
 
-
+Link: https://hisnameisrehd.github.io/react-crypto-tracker/
