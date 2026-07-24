@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/react-crypto-tracker/static/css/main.25aaccbc.chunk.css",
+    "main.js": "/react-crypto-tracker/static/js/main.a692a59c.chunk.js",
+    "main.js.map": "/react-crypto-tracker/static/js/main.a692a59c.chunk.js.map",
+    "runtime-main.js": "/react-crypto-tracker/static/js/runtime-main.853acf2b.js",
+    "runtime-main.js.map": "/react-crypto-tracker/static/js/runtime-main.853acf2b.js.map",
+    "static/js/2.d4561b0f.chunk.js": "/react-crypto-tracker/static/js/2.d4561b0f.chunk.js",
+    "static/js/2.d4561b0f.chunk.js.map": "/react-crypto-tracker/static/js/2.d4561b0f.chunk.js.map",
+    "index.html": "/react-crypto-tracker/index.html",
+    "static/css/main.25aaccbc.chunk.css.map": "/react-crypto-tracker/static/css/main.25aaccbc.chunk.css.map",
+    "static/js/2.d4561b0f.chunk.js.LICENSE.txt": "/react-crypto-tracker/static/js/2.d4561b0f.chunk.js.LICENSE.txt"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.853acf2b.js",
+    "static/js/2.d4561b0f.chunk.js",
+    "static/css/main.25aaccbc.chunk.css",
+    "static/js/main.a692a59c.chunk.js"
+  ]
+}
